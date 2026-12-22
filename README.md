@@ -1,6 +1,6 @@
 # Lost Salvador - Jeronimo
 
-RPG de ação com câmera isométrica, no navegador, em cima do mapa real de Salvador. Seis Relíquias trancavam o Caos embaixo da Baía de Todos-os-Santos; elas se partiram, e cada uma foi parar com um guardião do folclore. Você junta as seis e fecha a Arca na Colina do Bonfim.
+RPG de ação com câmera isométrica, no navegador, em cima do mapa real de Salvador.
 
 [![Tela de abertura](docs/fotos/v4/titulo.png)](https://lost-salvador-jeronimo.vercel.app)
 
