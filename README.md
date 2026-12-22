@@ -2,13 +2,15 @@
 
 RPG de ação com câmera isométrica, no navegador, em cima do mapa real de Salvador. Seis Relíquias trancavam o Caos embaixo da Baía de Todos-os-Santos; elas se partiram, e cada uma foi parar com um guardião do folclore. Você junta as seis e fecha a Arca na Colina do Bonfim.
 
-![Tela de abertura](docs/fotos/v4/titulo.png)
+[![Tela de abertura](docs/fotos/v4/titulo.png)](https://lost-salvador-jeronimo.vercel.app)
 
 ![Heróis](docs/fotos/v4/herois.png)
 
 ![Montaria](docs/fotos/v4/montaria.png)
 
 ## Jogar
+
+### ▶ [Jogar agora no navegador](https://lost-salvador-jeronimo.vercel.app)
 
 Precisa de computador com teclado e mouse; Chrome ou Edge funcionam melhor.
 

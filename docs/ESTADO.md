@@ -1,4 +1,5 @@
 # Estado (22/12/2026)
+Publicado em 22/12/2026: https://lost-salvador-jeronimo.vercel.app (Vercel republica sozinha a cada `git push` na branch main de https://github.com/kervenayres/lost-salvador-jeronimo).
 PRONTO: mapa, 3 heróis (9 golpes cada), 21 mobs, 6 chefes, 30 marcos, campanha q1–q15 + 6 extras, fendas, forja, montaria, música e sons, título, README, JOGAR.bat, build em `dist`.
 
 Conferido: `tests/jogador_1..4.mjs` (mouse e teclado reais; na campanha os inimigos são mortos por atalho), `npm run bot -- andar|lutar|chefes`, `tests/camera.mjs`, `tests/final.mjs` (build servido por tools/servir.mjs).
