@@ -1,0 +1,11 @@
+node_modules/
+dist/
+shots/
+.vercel/
+.env*
+*.log
+__pycache__/
+# intermediarios do Blender e dados brutos do mapa (60 MB; o mapa pronto esta em public/data)
+tools/herois/tmp/
+tools/criaturas/tmp/
+data/raw/

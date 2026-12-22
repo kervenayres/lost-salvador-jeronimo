@@ -1,0 +1,319 @@
+{
+ "resumo": {
+  "porCausa": {
+   "objeto/parede rente": 6,
+   "marco farol_barra": 1,
+   "água": 1,
+   "marco igreja_bonfim": 2,
+   "quina": 2
+  },
+  "semDesvioPorCausa": {
+   "marco igreja_bonfim": 2
+  },
+  "porTipoVia": {
+   "calçadão": 12
+  },
+  "porZona": {
+   "dique": 1,
+   "barra": 2,
+   "riovermelho": 2,
+   "itapagipe": 4,
+   "vitoria": 1,
+   "comercio": 2
+  },
+  "inalcancaveis": [],
+  "problemasMissao": [],
+  "falhasMarco": [],
+  "errosConsole": []
+ },
+ "rotas": [
+  {
+   "de": "Farol da Barra",
+   "para": "Largo da Mariquita",
+   "metros": 5454,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Largo da Mariquita",
+   "para": "Porto da Barra",
+   "metros": 5667,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Porto da Barra",
+   "para": "Campo Grande",
+   "metros": 2761,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Campo Grande",
+   "para": "Dique do Tororó",
+   "metros": 2004,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Dique do Tororó",
+   "para": "Praça da Piedade",
+   "metros": 1498,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Praça da Piedade",
+   "para": "Praça Castro Alves",
+   "metros": 640,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Praça Castro Alves",
+   "para": "Mercado Modelo",
+   "metros": 1286,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Mercado Modelo",
+   "para": "Largo do Pelourinho",
+   "metros": 1402,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Largo do Pelourinho",
+   "para": "Santo Antônio Além do Carmo",
+   "metros": 1219,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Santo Antônio Além do Carmo",
+   "para": "Ponta de Humaitá",
+   "metros": 4986,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Ponta de Humaitá",
+   "para": "Colina do Bonfim",
+   "metros": 1616,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Colina do Bonfim",
+   "para": "Farol da Barra",
+   "metros": 11156,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Farol da Barra",
+   "para": "Farol da Barra",
+   "metros": 105,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Campo Grande",
+   "para": "Campo Grande",
+   "metros": 186,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Largo do Pelourinho",
+   "para": "Terreiro de Jesus",
+   "metros": 291,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Mercado Modelo",
+   "para": "Praça Cairu",
+   "metros": 590,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Dique do Tororó",
+   "para": "Dique do Tororó",
+   "metros": 1243,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Colina do Bonfim",
+   "para": "Colina do Bonfim",
+   "metros": 60,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Farol da Barra",
+   "para": "Barra",
+   "metros": 175,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Farol da Barra",
+   "para": "Corredor da Vitória",
+   "metros": 1992,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Farol da Barra",
+   "para": "Centro Histórico",
+   "metros": 5834,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Farol da Barra",
+   "para": "Comércio",
+   "metros": 5250,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Farol da Barra",
+   "para": "Dique do Tororó",
+   "metros": 6256,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Farol da Barra",
+   "para": "Liberdade",
+   "metros": 7789,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Farol da Barra",
+   "para": "Rio Vermelho",
+   "metros": 5048,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Farol da Barra",
+   "para": "Brotas",
+   "metros": 7571,
+   "travas": 0,
+   "semDesvio": 0
+  },
+  {
+   "de": "Farol da Barra",
+   "para": "Península de Itapagipe",
+   "metros": 11262,
+   "travas": 0,
+   "semDesvio": 0
+  }
+ ],
+ "travas": [
+  {
+   "x": -60.6,
+   "z": 1977.1,
+   "rua": "(calçadão 1036)",
+   "causa": "objeto/parede rente",
+   "semDesvio": false,
+   "cls": "calçadão"
+  },
+  {
+   "x": -2327.3,
+   "z": 4321.3,
+   "rua": "(calçadão 1044)",
+   "causa": "marco farol_barra",
+   "semDesvio": false,
+   "cls": "calçadão"
+  },
+  {
+   "x": 847.4,
+   "z": 3406.7,
+   "rua": "(calçadão 3765)",
+   "causa": "objeto/parede rente",
+   "semDesvio": false,
+   "cls": "calçadão"
+  },
+  {
+   "x": 1197.2,
+   "z": -3184.1,
+   "rua": "(calçadão 4104)",
+   "causa": "objeto/parede rente",
+   "semDesvio": false,
+   "cls": "calçadão"
+  },
+  {
+   "x": 2482.3,
+   "z": 4209.9,
+   "rua": "(calçadão 5944)",
+   "causa": "água",
+   "semDesvio": false,
+   "cls": "calçadão"
+  },
+  {
+   "x": -2178.8,
+   "z": 4278.8,
+   "rua": "(calçadão 6785)",
+   "causa": "objeto/parede rente",
+   "semDesvio": false,
+   "cls": "calçadão"
+  },
+  {
+   "x": 343.6,
+   "z": -5260.4,
+   "rua": "(calçadão 6928)",
+   "causa": "marco igreja_bonfim",
+   "semDesvio": true,
+   "cls": "calçadão"
+  },
+  {
+   "x": 351.7,
+   "z": -5254.6,
+   "rua": "(calçadão 6928)",
+   "causa": "marco igreja_bonfim",
+   "semDesvio": true,
+   "cls": "calçadão"
+  },
+  {
+   "x": -1601.9,
+   "z": 2651.4,
+   "rua": "2ª Travessa Engenheiro Souza Lima",
+   "causa": "objeto/parede rente",
+   "semDesvio": false,
+   "cls": "calçadão"
+  },
+  {
+   "x": 982.4,
+   "z": -5468.5,
+   "rua": "(calçadão 11687)",
+   "causa": "objeto/parede rente",
+   "semDesvio": false,
+   "cls": "calçadão"
+  },
+  {
+   "x": -1159.5,
+   "z": 868.3,
+   "rua": "(calçadão 12121)",
+   "causa": "quina",
+   "semDesvio": false,
+   "cls": "calçadão"
+  },
+  {
+   "x": -1024.4,
+   "z": 971.3,
+   "rua": "(calçadão 12122)",
+   "causa": "quina",
+   "semDesvio": false,
+   "cls": "calçadão"
+  }
+ ],
+ "km": 1271
+}

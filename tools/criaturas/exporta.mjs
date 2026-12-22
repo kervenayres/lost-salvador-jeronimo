@@ -1,0 +1,12 @@
+// Salva a malha montada em codigo de cada criatura (pecas, cores, pesos, ossos) para tools/criaturas/esculpe.py. Precisa de `npm run dev`.
+// uso: node tools/criaturas/exporta.mjs [mob:siri boss:mula ...]
+import { chromium } from 'playwright-core'; import { mkdirSync, writeFileSync } from 'node:fs';
+const D = new URL('./tmp/', import.meta.url); mkdirSync(D, { recursive: true });
+const b = await chromium.launch({ channel: 'chrome', headless: true, args: ['--use-angle=d3d11', '--mute-audio'] });
+try { const p = await b.newPage(); p.on('console', (m) => m.type() === 'error' && console.log(m.text())); await p.goto('http://127.0.0.1:5199/lab.html?cru=1'); await p.waitForFunction('window.__ready||window.__error', null, { timeout: 60000 });
+  const R = await p.evaluate(async (quero) => { const { MOBS, BOSS } = window.__reg, out = []; const L = [...Object.keys(MOBS).map((k) => ['mob', k]), ...Object.keys(BOSS).map((k) => ['boss', k])].filter(([t, k]) => k !== 'boneco' && (!quero.length || quero.includes(t + ':' + k)));
+    for (const [t, k] of L) { const m = (t === 'mob' ? MOBS : BOSS)[k].model(), g = m.mesh?.geometry; if (!g) { console.error('sem malha', k); continue; } const A = (n) => Array.from(g.attributes[n].array, (x) => +x.toFixed(5));
+      out.push({ id: k, tipo: t, chave: m.chave, altura: m.height, extras: m.root.getObjectsByProperty('isMesh', true).length - 1, ossos: m.mesh.skeleton.bones.map((o) => [o.name, o.parent?.isBone ? o.parent.name : null, m.base0[o.name]]), partes: g.userData.partes, P: A('position'), N: A('normal'), C: A('color'), M: A('mat'), SI: A('skinIndex'), SW: A('skinWeight'), I: Array.from(g.index.array) }); }
+    return out; }, process.argv.slice(2));
+  for (const r of R) { writeFileSync(new URL(r.chave + '.json', D), JSON.stringify(r)); const cores = {}; for (const [v] of r.partes) { const h = '#' + [0, 1, 2].map((i) => { let c = r.C[v * 3 + i]; c = c <= .0031308 ? c * 12.92 : 1.055 * c ** (1 / 2.4) - .055; return Math.round(Math.min(1, c) * 255).toString(16).padStart(2, '0'); }).join(''); const q = h + (r.M[v * 4 + 1] > .4 ? 'm' : '') + (r.M[v * 4 + 2] > 0 ? 'g' : ''); cores[q] = (cores[q] ?? 0) + 1; } console.log(`${r.tipo}:${r.id} [${r.chave}] h${r.altura} tri ${r.I.length / 3} pecas ${r.partes.length} extras ${r.extras} ossos ${r.ossos.length} |`, Object.entries(cores).sort((a, b) => b[1] - a[1]).slice(0, 22).map((x) => x.join(':')).join(' ')); }
+} finally { await b.close(); }
